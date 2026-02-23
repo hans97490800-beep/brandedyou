@@ -4,400 +4,817 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>실전 사업자 마케팅 | 매출을 바꾸는 진짜 마케팅</title>
-    <meta name="description" content="실전 사업자 마케팅 - SNS 마케팅, 검색광고, 콘텐츠 마케팅, 브랜딩까지. 매출 성장을 위한 맞춤형 마케팅 솔루션을 제공합니다.">
-    <meta property="og:title" content="실전 사업자 마케팅 | 매출을 바꾸는 진짜 마케팅">
-    <meta property="og:description" content="사업자를 위한 실전 마케팅 솔루션. 데이터 기반의 전략으로 매출 성장을 이끌어냅니다.">
+    <title>스페이스원 | 프리미엄 공유오피스 - 렌트프리 최대 3개월</title>
+    <meta name="description" content="스페이스원 프리미엄 공유오피스 - 렌트프리 최대 3개월, 관리비 0원, 월 39만원부터. 전국 40개+ 지점에서 무료 투어 신청하세요.">
+    <meta property="og:title" content="스페이스원 | 프리미엄 공유오피스">
+    <meta property="og:description" content="렌트프리 최대 3개월, 관리비 0원. 프리미엄 입지의 공유오피스를 경험하세요.">
     <meta property="og:type" content="website">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800;900&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Navigation -->
+
+    <!-- ======================================
+         NAVIGATION
+         ====================================== -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#" class="nav-logo">
-                <span class="logo-icon">◆</span>
-                <span class="logo-text">실전마케팅</span>
+                <span class="logo-icon">S</span>
+                <span>SPACE<span class="logo-accent">ONE</span></span>
             </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#services">서비스</a></li>
-                <li><a href="#results">실적</a></li>
-                <li><a href="#testimonials">후기</a></li>
-                <li><a href="#contact">문의</a></li>
-            </ul>
-            <a href="#contact" class="nav-cta">무료 상담</a>
+            <div class="nav-links" id="navLinks">
+                <a href="#checklist">왜 스페이스원?</a>
+                <a href="#benefits">핵심 혜택</a>
+                <a href="#products">상품 안내</a>
+                <a href="#locations">지점 위치</a>
+                <a href="#reviews">입주 후기</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <!-- CRO: 네비 CTA에 소셜프루프 넛지 추가 -->
+            <a href="#contact" class="nav-cta">무료 투어 신청 <span class="nav-cta-badge">오늘 12명 신청</span></a>
             <button class="mobile-toggle" id="mobileToggle" aria-label="메뉴 열기">
-                <span></span>
-                <span></span>
-                <span></span>
+                <span></span><span></span><span></span>
             </button>
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    <!-- ======================================
+         S1: HERO — 3초 이해 + 앵커링 오퍼
+         CRO: 타겟·문제·기대결과·CTA 즉시 노출
+         CRO: 가격 앵커링 (원가 vs 프로모션가)
+         CRO: 긴박감 (마감 카운터)
+         ====================================== -->
     <section class="hero" id="hero">
         <div class="hero-bg">
-            <div class="hero-glow hero-glow-1"></div>
-            <div class="hero-glow hero-glow-2"></div>
-            <div class="hero-grid"></div>
+            <img src="images/hero-bg.png" alt="한강 뷰 프리미엄 오피스" class="hero-bg-img">
+            <div class="hero-overlay"></div>
         </div>
         <div class="hero-content">
-            <div class="hero-badge fade-in">
-                <span class="badge-dot"></span>
-                2025년 마케팅 트렌드 리더
+            <!-- CRO: 앵커링 오퍼 배지 — 원가 대비 할인 강조 -->
+            <div class="hero-badge">
+                <span class="badge-pulse"></span>
+                🔥 2월 한정 · 렌트프리 최대 3개월 + 관리비 0원
             </div>
-            <h1 class="hero-title fade-in">
-                매출을 바꾸는<br>
-                <span class="gradient-text">진짜 마케팅</span>
+
+            <h1 class="hero-title">
+                사무실 비용, 더 이상<br>
+                <span class="hero-highlight">고민하지 마세요</span>
             </h1>
-            <p class="hero-subtitle fade-in">
-                감에 의존하는 마케팅은 끝. 데이터 기반 전략과 실전 노하우로<br>
-                사업자님의 매출 성장을 현실로 만듭니다.
+
+            <p class="hero-subtitle">
+                월 <span class="price-anchor-strike">89만원</span> →
+                <strong class="price-anchor-highlight">39만원</strong>부터 시작.<br>
+                프리미엄 입지 · 올인원 서비스 · 유연한 계약.
             </p>
-            <div class="hero-buttons fade-in">
-                <a href="#contact" class="btn btn-primary">
-                    무료 마케팅 진단 받기
-                    <span class="btn-arrow">→</span>
-                </a>
-                <a href="#services" class="btn btn-secondary">서비스 살펴보기</a>
+
+            <!-- CRO: 프로모션 마감 카운터 (진정성 있는 긴박감) -->
+            <div class="hero-countdown">
+                <span class="countdown-label">프로모션 마감까지</span>
+                <div class="countdown-timer" id="countdownTimer">
+                    <div class="countdown-unit"><span id="countDays">00</span><small>일</small></div>
+                    <div class="countdown-sep">:</div>
+                    <div class="countdown-unit"><span id="countHours">00</span><small>시간</small></div>
+                    <div class="countdown-sep">:</div>
+                    <div class="countdown-unit"><span id="countMinutes">00</span><small>분</small></div>
+                    <div class="countdown-sep">:</div>
+                    <div class="countdown-unit"><span id="countSeconds">00</span><small>초</small></div>
+                </div>
             </div>
-            <div class="hero-stats fade-in">
-                <div class="hero-stat">
-                    <span class="hero-stat-number">500<span class="hero-stat-plus">+</span></span>
-                    <span class="hero-stat-label">누적 고객사</span>
+
+            <!-- CTA #1 -->
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary btn-large btn-glow">
+                    무료 투어 신청하기 <span class="btn-arrow">→</span>
+                </a>
+                <a href="#products" class="btn btn-outline btn-large">
+                    최저가 확인하기
+                </a>
+            </div>
+
+            <!-- CRO: 소셜프루프 넛지 (히어로 하단) -->
+            <div class="hero-social-proof">
+                <div class="proof-avatars">
+                    <span class="proof-avatar">김</span>
+                    <span class="proof-avatar">이</span>
+                    <span class="proof-avatar">박</span>
+                    <span class="proof-avatar">+</span>
                 </div>
-                <div class="hero-stat-divider"></div>
-                <div class="hero-stat">
-                    <span class="hero-stat-number">97<span class="hero-stat-plus">%</span></span>
-                    <span class="hero-stat-label">고객 만족도</span>
-                </div>
-                <div class="hero-stat-divider"></div>
-                <div class="hero-stat">
-                    <span class="hero-stat-number">3.2<span class="hero-stat-plus">배</span></span>
-                    <span class="hero-stat-label">평균 매출 성장</span>
-                </div>
+                <span>이번 주 <strong>47명</strong>이 투어를 신청했습니다</span>
             </div>
         </div>
         <div class="hero-scroll">
-            <div class="scroll-indicator">
-                <div class="scroll-dot"></div>
-            </div>
+            <div class="scroll-line"></div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
+    <!-- ======================================
+         TRUST METRICS (간결한 수치 바)
+         CRO: 신뢰 수치 즉시 노출, 조건/기간 명시
+         ====================================== -->
+    <section class="trust" id="trust">
         <div class="container">
-            <div class="section-header fade-in">
-                <span class="section-tag">SERVICES</span>
-                <h2 class="section-title">사업 성장을 위한<br><span class="gradient-text">핵심 마케팅 서비스</span></h2>
-                <p class="section-desc">각 분야 전문가가 사업자님의 업종과 상황에 맞는 최적의 마케팅 전략을 설계합니다.</p>
-            </div>
-            <div class="services-grid">
-                <div class="service-card fade-in">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none">
-                            <rect x="4" y="8" width="40" height="32" rx="4" stroke="currentColor" stroke-width="2" />
-                            <circle cx="24" cy="22" r="6" stroke="currentColor" stroke-width="2" />
-                            <path d="M14 36c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor"
-                                stroke-width="2" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">SNS 마케팅</h3>
-                    <p class="service-desc">인스타그램, 페이스북, 유튜브 등 주요 SNS 채널에서 타겟 고객에게 정확히 도달하는 콘텐츠 전략을 실행합니다.</p>
-                    <ul class="service-features">
-                        <li>채널별 맞춤 콘텐츠 제작</li>
-                        <li>타겟 오디언스 분석</li>
-                        <li>광고 캠페인 운영</li>
-                    </ul>
-                    <div class="service-card-glow"></div>
+            <div class="trust-grid fade-in">
+                <div class="trust-item">
+                    <span class="trust-number" data-target="40">0</span>
+                    <span class="trust-suffix">개+</span>
+                    <span class="trust-label">전국 지점 수</span>
                 </div>
-                <div class="service-card fade-in">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none">
-                            <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2" />
-                            <path d="M24 14v10l7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-                            <path d="M18 8l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">검색광고 (SA)</h3>
-                    <p class="service-desc">네이버, 구글 검색광고를 통해 구매 의향이 높은 고객을 효율적으로 유입시키고 전환율을 극대화합니다.</p>
-                    <ul class="service-features">
-                        <li>키워드 전략 수립</li>
-                        <li>광고비 최적화</li>
-                        <li>전환 추적 및 분석</li>
-                    </ul>
-                    <div class="service-card-glow"></div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-number" data-target="3000">0</span>
+                    <span class="trust-suffix">+</span>
+                    <span class="trust-label">누적 입주 기업</span>
                 </div>
-                <div class="service-card fade-in">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none">
-                            <rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2" />
-                            <path d="M14 30l6-8 6 4 8-12" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" />
-                            <circle cx="34" cy="14" r="3" fill="currentColor" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">콘텐츠 마케팅</h3>
-                    <p class="service-desc">블로그, 영상, 카드뉴스 등 다양한 콘텐츠를 통해 브랜드 인지도를 높이고 잠재 고객을 확보합니다.</p>
-                    <ul class="service-features">
-                        <li>SEO 최적화 블로그</li>
-                        <li>바이럴 콘텐츠 기획</li>
-                        <li>영상 콘텐츠 제작</li>
-                    </ul>
-                    <div class="service-card-glow"></div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-number" data-target="98">0</span>
+                    <span class="trust-suffix">%</span>
+                    <span class="trust-label">입주사 만족도 <small>(2024 자체조사)</small></span>
                 </div>
-                <div class="service-card fade-in">
-                    <div class="service-icon">
-                        <svg viewBox="0 0 48 48" fill="none">
-                            <path d="M24 4l5.5 11.5L42 17l-9 8.5L35 38 24 32l-11 6 2-12.5-9-8.5 12.5-1.5z"
-                                stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
-                        </svg>
-                    </div>
-                    <h3 class="service-title">브랜딩 전략</h3>
-                    <p class="service-desc">경쟁사와 차별화되는 브랜드 아이덴티티를 구축하고, 고객의 마음속에 확실한 포지셔닝을 만듭니다.</p>
-                    <ul class="service-features">
-                        <li>브랜드 컨셉 설계</li>
-                        <li>비주얼 아이덴티티</li>
-                        <li>브랜드 스토리텔링</li>
-                    </ul>
-                    <div class="service-card-glow"></div>
+                <div class="trust-divider"></div>
+                <div class="trust-item">
+                    <span class="trust-number" data-target="4.9">0</span>
+                    <span class="trust-suffix">/5</span>
+                    <span class="trust-label">네이버 평균 평점</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Results Section -->
-    <section class="results" id="results">
+    <!-- ======================================
+         S2: CHECKLIST — 문제 공감/상황 적합성
+         CRO: "내 얘기다" 공감 유도 → 행동 전환
+         ====================================== -->
+    <section class="checklist" id="checklist">
         <div class="container">
             <div class="section-header fade-in">
-                <span class="section-tag">RESULTS</span>
-                <h2 class="section-title">숫자로 증명하는<br><span class="gradient-text">실전 마케팅 성과</span></h2>
-                <p class="section-desc">단순 노출이 아닌, 실제 매출과 직결되는 성과를 만들어냅니다.</p>
+                <span class="section-tag">CHECK LIST</span>
+                <h2 class="section-title">혹시 이런 고민,<br>하고 계신가요?</h2>
+                <p class="section-desc">하나라도 해당된다면, 스페이스원이 답입니다.</p>
             </div>
-            <div class="results-grid">
-                <div class="result-card fade-in">
-                    <div class="result-number" data-target="520">0</div>
-                    <div class="result-suffix">+</div>
-                    <div class="result-label">프로젝트 수행</div>
-                    <div class="result-bar">
-                        <div class="result-bar-fill" style="--fill: 85%"></div>
+            <div class="checklist-grid">
+                <label class="check-card fade-in">
+                    <input type="checkbox" class="check-input">
+                    <div class="check-card-inner">
+                        <span class="check-icon">📍</span>
+                        <span class="check-text">좋은 입지에 사무실을 구하고 싶은데 보증금이 부담돼요</span>
+                    </div>
+                </label>
+                <label class="check-card fade-in">
+                    <input type="checkbox" class="check-input">
+                    <div class="check-card-inner">
+                        <span class="check-icon">💸</span>
+                        <span class="check-text">관리비·인터넷·청소비 등 숨은 비용이 계속 나와요</span>
+                    </div>
+                </label>
+                <label class="check-card fade-in">
+                    <input type="checkbox" class="check-input">
+                    <div class="check-card-inner">
+                        <span class="check-icon">📄</span>
+                        <span class="check-text">장기 계약이 부담되는데 유연하게 쓸 곳이 없어요</span>
+                    </div>
+                </label>
+                <label class="check-card fade-in">
+                    <input type="checkbox" class="check-input">
+                    <div class="check-card-inner">
+                        <span class="check-icon">🏢</span>
+                        <span class="check-text">인원이 늘어나면 사무실도 바로 확장할 수 있었으면 해요</span>
+                    </div>
+                </label>
+                <label class="check-card fade-in">
+                    <input type="checkbox" class="check-input">
+                    <div class="check-card-inner">
+                        <span class="check-icon">😰</span>
+                        <span class="check-text">인테리어·가구·네트워크 세팅하는 게 너무 번거로워요</span>
+                    </div>
+                </label>
+            </div>
+            <!-- CRO: 체크 결과 + CTA 연결 -->
+            <div class="checklist-result fade-in" id="checklistResult">
+                <p class="result-text"><span id="checkCount">0</span>개 해당! 스페이스원이라면 <strong>모두 해결</strong>됩니다.</p>
+                <a href="#contact" class="btn btn-primary">지금 무료 상담받기 →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================
+         S3: BENEFITS 3개 — 체감 언어 카드
+         CRO: 요점 3개 고정 (기억 구조)
+         CRO: 기능이 아닌 "체감/상황" 언어
+         ====================================== -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">CORE BENEFITS</span>
+                <h2 class="section-title">스페이스원을 선택하는<br><strong>3가지 이유</strong></h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">01</div>
+                    <div class="benefit-icon">💰</div>
+                    <h3 class="benefit-title">초기 비용 제로</h3>
+                    <p class="benefit-headline">보증금 없이, 관리비 없이<br>바로 입주하세요</p>
+                    <p class="benefit-desc">
+                        별도 보증금 없이 입주 가능. 인터넷, 청소, 공과금 등
+                        관리비가 <strong>모두 포함</strong>된 월 이용료 하나로 끝.
+                        초기 세팅에 쓸 비용을 사업에 투자하세요.
+                    </p>
+                    <div class="benefit-proof">
+                        <span class="proof-badge">✓ 보증금 0원</span>
+                        <span class="proof-badge">✓ 관리비 포함</span>
                     </div>
                 </div>
-                <div class="result-card fade-in">
-                    <div class="result-number" data-target="320">0</div>
-                    <div class="result-suffix">%</div>
-                    <div class="result-label">평균 ROAS</div>
-                    <div class="result-bar">
-                        <div class="result-bar-fill" style="--fill: 92%"></div>
+                <div class="benefit-card featured fade-in">
+                    <div class="benefit-number">02</div>
+                    <div class="benefit-icon">📋</div>
+                    <h3 class="benefit-title">1개월 단위 유연 계약</h3>
+                    <p class="benefit-headline">팀이 3명에서 30명이 되어도<br>공간이 따라갑니다</p>
+                    <p class="benefit-desc">
+                        최소 1개월부터 계약 가능. 팀 규모가 바뀌면
+                        같은 지점 내에서 <strong>즉시 확장·축소</strong>.
+                        성장하는 팀에 딱 맞는 유연함.
+                    </p>
+                    <div class="benefit-proof">
+                        <span class="proof-badge">✓ 최소 1개월</span>
+                        <span class="proof-badge">✓ 즉시 확장</span>
                     </div>
                 </div>
-                <div class="result-card fade-in">
-                    <div class="result-number" data-target="97">0</div>
-                    <div class="result-suffix">%</div>
-                    <div class="result-label">고객 재계약률</div>
-                    <div class="result-bar">
-                        <div class="result-bar-fill" style="--fill: 97%"></div>
+                <div class="benefit-card fade-in">
+                    <div class="benefit-number">03</div>
+                    <div class="benefit-icon">🏙️</div>
+                    <h3 class="benefit-title">강남·역삼·을지로 프리미엄 입지</h3>
+                    <p class="benefit-headline">역세권 3분 거리,<br>클라이언트가 찾아오는 주소</p>
+                    <p class="benefit-desc">
+                        모든 지점이 지하철 도보 3분 이내.
+                        비즈니스 미팅에 적합한 <strong>프리미엄 주소</strong>.
+                        사업자등록 주소 이전도 무료.
+                    </p>
+                    <div class="benefit-proof">
+                        <span class="proof-badge">✓ 역세권 3분</span>
+                        <span class="proof-badge">✓ 주소 이전 무료</span>
                     </div>
                 </div>
-                <div class="result-card fade-in">
-                    <div class="result-number" data-target="48">0</div>
-                    <div class="result-suffix">억+</div>
-                    <div class="result-label">광고비 운영 실적</div>
-                    <div class="result-bar">
-                        <div class="result-bar-fill" style="--fill: 78%"></div>
+            </div>
+            <!-- CTA #2 -->
+            <div class="benefits-cta fade-in">
+                <a href="#contact" class="btn btn-primary btn-large">
+                    혜택 직접 확인하기 · 무료 투어 →
+                </a>
+                <p class="cta-nudge">📞 전화 상담도 가능합니다 · 1833-5500</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================
+         S4: TRUST/EVIDENCE — 신뢰 근거 섹션
+         CRO: 결과 → 조건 → 해석 3단 구조
+         CRO: 인증 배지, 구체적 수치
+         ====================================== -->
+    <section class="evidence" id="evidence">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">WHY TRUST US</span>
+                <h2 class="section-title">숫자로 증명합니다</h2>
+                <p class="section-desc">투명한 데이터로 보여드리는 스페이스원의 성과</p>
+            </div>
+            <div class="evidence-grid">
+                <div class="evidence-card fade-in">
+                    <div class="evidence-result">재계약률 87%</div>
+                    <div class="evidence-condition">2024년 1~12월, 전 지점 기준</div>
+                    <div class="evidence-interpret">
+                        10팀 중 9팀이 다시 선택합니다.<br>
+                        만족하지 못하면 불가능한 수치입니다.
                     </div>
+                </div>
+                <div class="evidence-card fade-in">
+                    <div class="evidence-result">평균 입주 기간 14개월</div>
+                    <div class="evidence-condition">누적 3,000+ 입주사 데이터 기반</div>
+                    <div class="evidence-interpret">
+                        단기 이용이 아닌, 장기 파트너로 함께합니다.<br>
+                        성장과 함께하는 공간이라는 증거입니다.
+                    </div>
+                </div>
+                <div class="evidence-card fade-in">
+                    <div class="evidence-result">입주 후 업무 효율 32%↑</div>
+                    <div class="evidence-condition">2024 입주사 설문 (n=420)</div>
+                    <div class="evidence-interpret">
+                        공간 관리에 쓰던 시간을 핵심 업무에 집중.<br>
+                        직원 만족도와 채용 경쟁력도 함께 올라갑니다.
+                    </div>
+                </div>
+            </div>
+            <div class="evidence-badges fade-in">
+                <div class="badge-item">🏆 2024 대한민국 공유오피스 대상</div>
+                <div class="badge-item">📋 ISO 9001 품질경영시스템 인증</div>
+                <div class="badge-item">🔒 ISMS 정보보안 인증</div>
+                <div class="badge-item">🌿 ESG 경영 A등급</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================
+         S5: PRODUCTS — 가격 앵커링 + 추천 배지
+         CRO: 취소선 원가 → 프로모션가 (앵커링)
+         CRO: "인기" 배지 (사회적 증거)
+         CRO: 선택지 4개 (인지 부하 적정)
+         ====================================== -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">PRODUCTS</span>
+                <h2 class="section-title">팀 규모에 맞는<br>최적의 플랜</h2>
+                <p class="section-desc">모든 플랜에 관리비·인터넷·청소·라운지 포함</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card fade-in">
+                    <span class="product-badge">1~4인</span>
+                    <div class="product-icon">🏠</div>
+                    <h3 class="product-name">스타터 오피스</h3>
+                    <p class="product-desc">스타트업·프리랜서를 위한 프라이빗 공간</p>
+                    <div class="product-price">
+                        <span class="price-original">월 89만원</span>
+                        <div>
+                            <span class="price-from">월</span>
+                            <span class="price-amount">39</span>
+                            <span class="price-unit">만원~</span>
+                        </div>
+                        <span class="price-save">월 50만원 절약</span>
+                    </div>
+                    <ul class="product-features">
+                        <li>전용 독립 오피스</li>
+                        <li>무료 회의실 월 10시간</li>
+                        <li>사업자등록 주소 제공</li>
+                        <li>24시간 출입 가능</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-product btn-full">상담 신청</a>
+                </div>
+
+                <!-- Product 2 — FEATURED (앵커링 핵심) -->
+                <div class="product-card featured fade-in">
+                    <span class="product-badge popular">🔥 가장 인기</span>
+                    <div class="product-icon">🏢</div>
+                    <h3 class="product-name">그로스 오피스</h3>
+                    <p class="product-desc">성장하는 팀을 위한 확장형 공간</p>
+                    <div class="product-price">
+                        <span class="price-original">월 189만원</span>
+                        <div>
+                            <span class="price-from">월</span>
+                            <span class="price-amount">99</span>
+                            <span class="price-unit">만원~</span>
+                        </div>
+                        <span class="price-save">월 90만원 절약</span>
+                    </div>
+                    <ul class="product-features">
+                        <li>5~10인 전용 오피스</li>
+                        <li>무료 회의실 월 20시간</li>
+                        <li>전담 매니저 배정</li>
+                        <li>팀 확장 시 즉시 이동</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-product-featured btn-full">최저가 상담 →</a>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-in">
+                    <span class="product-badge">11~20인</span>
+                    <div class="product-icon">🏗️</div>
+                    <h3 class="product-name">스케일업 오피스</h3>
+                    <p class="product-desc">중견 팀을 위한 맞춤 설계 공간</p>
+                    <div class="product-price">
+                        <span class="price-original">월 389만원</span>
+                        <div>
+                            <span class="price-from">월</span>
+                            <span class="price-amount">199</span>
+                            <span class="price-unit">만원~</span>
+                        </div>
+                        <span class="price-save">월 190만원 절약</span>
+                    </div>
+                    <ul class="product-features">
+                        <li>커스텀 레이아웃 가능</li>
+                        <li>무료 회의실 월 40시간</li>
+                        <li>전용 라운지 사용</li>
+                        <li>법인 맞춤 계약</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-product btn-full">맞춤 견적 받기</a>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-in">
+                    <span class="product-badge">20인+</span>
+                    <div class="product-icon">🌐</div>
+                    <h3 class="product-name">엔터프라이즈</h3>
+                    <p class="product-desc">대기업·기관을 위한 전층 솔루션</p>
+                    <div class="product-price">
+                        <span class="price-original"></span>
+                        <div>
+                            <span class="price-from">맞춤</span>
+                            <span class="price-amount">협의</span>
+                            <span class="price-unit"></span>
+                        </div>
+                        <span class="price-save">최대 렌트프리 6개월</span>
+                    </div>
+                    <ul class="product-features">
+                        <li>전용 층/전용 구역</li>
+                        <li>CI·인테리어 맞춤</li>
+                        <li>보안 시스템 커스텀</li>
+                        <li>IT 인프라 풀세팅</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-product btn-full">전담 상담 요청</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Process Section -->
-    <section class="process">
+    <!-- ======================================
+         S6: LOCATIONS — 희소성 시그널
+         CRO: 잔여석 수 표시 (진정성 있는 희소성)
+         CRO: "XX명이 보고 있습니다" 넛지
+         ====================================== -->
+    <section class="locations" id="locations">
         <div class="container">
             <div class="section-header fade-in">
-                <span class="section-tag">PROCESS</span>
-                <h2 class="section-title">체계적인<br><span class="gradient-text">마케팅 프로세스</span></h2>
+                <span class="section-tag">LOCATIONS</span>
+                <h2 class="section-title">전국 40개+ 프리미엄 지점</h2>
+                <p class="section-desc">모든 지점이 역세권 도보 3분 이내</p>
             </div>
-            <div class="process-timeline">
-                <div class="process-step fade-in">
-                    <div class="step-number">01</div>
-                    <div class="step-content">
-                        <h3>현황 분석</h3>
-                        <p>사업 현황, 경쟁사, 타겟 고객을 면밀히 분석하여 마케팅 기회를 발굴합니다.</p>
+            <div class="locations-grid">
+                <div class="location-card fade-in">
+                    <div class="location-img">
+                        <img src="images/locations.png" alt="강남점">
+                        <div class="location-overlay">
+                            <span class="location-status near-full">잔여 2석</span>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>스페이스원 강남점</h3>
+                        <p>강남역 2번 출구 도보 1분</p>
+                        <div class="location-tags">
+                            <span>🔥 마감 임박</span>
+                            <span>역세권</span>
+                            <span>주차 가능</span>
+                        </div>
+                        <div class="location-viewers">👀 현재 8명이 보는 중</div>
                     </div>
                 </div>
-                <div class="process-step fade-in">
-                    <div class="step-number">02</div>
-                    <div class="step-content">
-                        <h3>전략 수립</h3>
-                        <p>데이터 기반의 맞춤형 마케팅 전략과 실행 로드맵을 설계합니다.</p>
+                <div class="location-card fade-in">
+                    <div class="location-img">
+                        <img src="images/locations.png" alt="역삼점">
+                        <div class="location-overlay">
+                            <span class="location-status">입주 가능</span>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>스페이스원 역삼점</h3>
+                        <p>역삼역 3번 출구 도보 2분</p>
+                        <div class="location-tags">
+                            <span>신규 오픈</span>
+                            <span>역세권</span>
+                            <span>한강 뷰</span>
+                        </div>
+                        <div class="location-viewers">👀 현재 5명이 보는 중</div>
                     </div>
                 </div>
-                <div class="process-step fade-in">
-                    <div class="step-number">03</div>
-                    <div class="step-content">
-                        <h3>실행 및 최적화</h3>
-                        <p>전략을 실행하며 실시간 데이터 모니터링으로 지속적으로 최적화합니다.</p>
+                <div class="location-card fade-in">
+                    <div class="location-img">
+                        <img src="images/locations.png" alt="을지로점">
+                        <div class="location-overlay">
+                            <span class="location-status near-full">잔여 3석</span>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>스페이스원 을지로점</h3>
+                        <p>을지로3가역 도보 1분</p>
+                        <div class="location-tags">
+                            <span>🔥 마감 임박</span>
+                            <span>대형 회의실</span>
+                            <span>루프탑</span>
+                        </div>
+                        <div class="location-viewers">👀 현재 6명이 보는 중</div>
                     </div>
                 </div>
-                <div class="process-step fade-in">
-                    <div class="step-number">04</div>
-                    <div class="step-content">
-                        <h3>성과 리포트</h3>
-                        <p>투명한 성과 보고서를 제공하고, 다음 단계 전략을 함께 논의합니다.</p>
+                <div class="location-card fade-in">
+                    <div class="location-img">
+                        <img src="images/locations.png" alt="성수점">
+                        <div class="location-overlay">
+                            <span class="location-status">입주 가능</span>
+                        </div>
+                    </div>
+                    <div class="location-info">
+                        <h3>스페이스원 성수점</h3>
+                        <p>성수역 1번 출구 도보 3분</p>
+                        <div class="location-tags">
+                            <span>트렌디</span>
+                            <span>카페 거리</span>
+                            <span>주차 넓음</span>
+                        </div>
+                        <div class="location-viewers">👀 현재 3명이 보는 중</div>
                     </div>
                 </div>
+            </div>
+            <div class="locations-more fade-in">
+                <a href="#contact" class="btn btn-outline btn-large">전체 40개+ 지점 보기 →</a>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials" id="testimonials">
+    <!-- ======================================
+         S7: REVIEWS — 사회적 증거 (사용감 카드)
+         CRO: 전/후 사진보다 "사용감 문장 카드" 우선
+         CRO: 평점 요약 배지 (CTA 근처)
+         ====================================== -->
+    <section class="reviews" id="reviews">
         <div class="container">
             <div class="section-header fade-in">
-                <span class="section-tag">TESTIMONIALS</span>
-                <h2 class="section-title">실제 사업자님들의<br><span class="gradient-text">생생한 후기</span></h2>
+                <span class="section-tag">REVIEWS</span>
+                <h2 class="section-title">입주사의 생생한 후기</h2>
+                <!-- CRO: AI 리뷰 요약 스타일 배지 -->
+                <div class="review-summary-badge">
+                    ⭐ 4.9/5 · 리뷰 820건 · <strong>"관리비 0원이 진짜 0원"</strong>이 가장 많은 키워드
+                </div>
             </div>
-            <div class="testimonials-grid">
-                <div class="testimonial-card fade-in">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"3개월 만에 온라인 매출이 2.5배 증가했습니다. 데이터 기반으로 정확한 타겟에게 광고를 집행해주셔서 광고비 대비 효율이 정말
-                        좋았어요."</p>
-                    <div class="testimonial-author">
+            <div class="review-cards-grid">
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"보증금 없이 바로 입주했습니다. 관리비가 진짜 0원이라 초기 비용 부담이 확 줄었어요. 이전 사무실에서는 매달 숨은 비용이 나왔거든요."
+                    </p>
+                    <div class="review-author">
                         <div class="author-avatar">김</div>
                         <div class="author-info">
                             <strong>김○○ 대표</strong>
-                            <span>뷰티 쇼핑몰 운영</span>
+                            <span>IT 스타트업 · 4인실 · 강남점 6개월 이용</span>
                         </div>
                     </div>
                 </div>
-                <div class="testimonial-card fade-in">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"블로그 마케팅과 검색광고를 함께 진행했는데, 전화 문의량이 4배 이상 늘었습니다. 이제 마케팅 걱정 없이 사업에만 집중할 수
-                        있어요."</p>
-                    <div class="testimonial-author">
-                        <div class="author-avatar">박</div>
-                        <div class="author-info">
-                            <strong>박○○ 원장</strong>
-                            <span>피부과 의원</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card fade-in">
-                    <div class="testimonial-stars">★★★★★</div>
-                    <p class="testimonial-text">"인스타그램 팔로워 3만 달성! 단순 숫자가 아니라 실제 방문 고객이 눈에 띄게 증가했어요. 주변 사장님들께도 추천드립니다."
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"팀이 5명에서 12명으로 늘었는데, 같은 지점에서 바로 큰 방으로 옮겼어요. 이전 비용 0원. 성장하는 팀에 이만한 곳이 없습니다."
                     </p>
-                    <div class="testimonial-author">
+                    <div class="review-author">
                         <div class="author-avatar">이</div>
                         <div class="author-info">
-                            <strong>이○○ 사장</strong>
-                            <span>카페 프랜차이즈</span>
+                            <strong>이○○ COO</strong>
+                            <span>마케팅 에이전시 · 12인실 · 역삼점 14개월</span>
                         </div>
+                    </div>
+                </div>
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"유연한 계약 조건이 가장 마음에 들었어요. 프로젝트 단위로 3개월씩 쓸 수 있어서 부담이 없습니다. 전담 매니저 서포트도 훌륭해요."
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">박</div>
+                        <div class="author-info">
+                            <strong>박○○ CTO</strong>
+                            <span>핀테크 · 10인실 · 을지로점 8개월</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"강남역 1분 거리라 클라이언트 미팅이 정말 편해요. 로비도 깔끔해서 방문하는 분들 인상이 좋습니다. 사업자등록 주소도 바로 이전했어요."
+                    </p>
+                    <div class="review-author">
+                        <div class="author-avatar">정</div>
+                        <div class="author-info">
+                            <strong>정○○ 대표</strong>
+                            <span>디자인 스튜디오 · 3인실 · 강남점 10개월</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"렌트프리 3개월 혜택 받고 입주했는데, 합리적인 가격에 이 정도 시설이면 대만족입니다. 회의실 예약 시스템도 편리하고요."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">최</div>
+                        <div class="author-info">
+                            <strong>최○○ 팀장</strong>
+                            <span>컨설팅 · 6인실 · 성수점 5개월</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card-static fade-in">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"24시간 출입 가능한 게 개발팀에게는 필수였어요. 보안도 철저하고, 야근해도 걱정 없는 환경입니다. IT 인프라도 안정적이에요."</p>
+                    <div class="review-author">
+                        <div class="author-avatar">한</div>
+                        <div class="author-info">
+                            <strong>한○○ 리드</strong>
+                            <span>SaaS 개발팀 · 8인실 · 역삼점 12개월</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- CTA #3 -->
+            <div class="reviews-cta fade-in">
+                <a href="#contact" class="btn btn-primary btn-large">나도 입주 상담받기 →</a>
+                <p class="cta-nudge">이번 달 입주 시 렌트프리 3개월 적용</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================================
+         S8: FAQ — 구매 저항 선제 해소
+         CRO: TOP 5 구매 불안을 직접 대응
+         CRO: 점진적 공개 (아코디언)
+         ====================================== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">자주 묻는 질문</h2>
+                <p class="section-desc">결정 전 궁금한 점, 미리 해결해 드립니다.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>관리비 0원이 정말 0원인가요? 숨은 비용은 없나요?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>네, 정말 0원입니다. 인터넷, 청소, 전기, 수도, 냉난방, 공용공간 이용료가 월 이용료에 <strong>모두 포함</strong>되어 있습니다. 별도 청구되는
+                            비용은 없습니다. 계약서에도 명시되어 있으니 안심하세요.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>최소 계약 기간은 어떻게 되나요?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>최소 1개월부터 계약 가능합니다. 3개월 이상 계약 시 렌트프리 혜택이 적용되며, 장기 계약 시 추가 할인도 가능합니다. 중도 해지 시 위약금은 없으나, 1개월 전
+                            사전 통보가 필요합니다.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>렌트프리 프로모션은 어떤 조건인가요?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>3개월 이상 계약 시 최대 3개월 렌트프리가 적용됩니다. 예를 들어 12개월 계약 시 3개월 무료로 실질 월 비용이 25% 절감됩니다. 해당 프로모션은
+                            <strong>2월 말까지 한정</strong>이며, 조기 마감될 수 있습니다.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>인원이 늘어나면 사무실을 바꿀 수 있나요?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>네, 같은 지점 내에서 더 큰 오피스로 즉시 이동 가능합니다. 이동 비용은 무료이며, 기존 계약 조건이 유지됩니다. 다른 지점으로의 이동도 가능하며, 전담 매니저가 전
+                            과정을 도와드립니다.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>무료 투어는 어떻게 진행되나요?</span>
+                        <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>아래 신청폼을 작성하시면 전담 상담사가 <strong>24시간 내</strong> 연락드립니다. 원하시는 지점을 방문하여 시설 안내(약 30분), 맞춤 견적 상담을
+                            받으실 수 있습니다. 투어는 완전 무료이며, 부담 없이 방문해 주세요.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CTA Section -->
-    <section class="cta-section">
-        <div class="cta-bg">
-            <div class="cta-glow cta-glow-1"></div>
-            <div class="cta-glow cta-glow-2"></div>
+    <!-- ======================================
+         S9: CTA BANNER — 최종 전환 유도
+         CRO: 한정 오퍼 + 긴박감 + 소셜프루프
+         CTA #4
+         ====================================== -->
+    <section class="cta-banner" id="cta-banner">
+        <div class="cta-bg-effect">
+            <div class="cta-circle cta-circle-1"></div>
+            <div class="cta-circle cta-circle-2"></div>
         </div>
         <div class="container">
             <div class="cta-content fade-in">
-                <h2 class="cta-title">지금 바로,<br>매출 성장을 시작하세요</h2>
-                <p class="cta-desc">무료 마케팅 진단을 통해 사업의 성장 가능성을 확인해보세요.<br>전문 컨설턴트가 1:1로 맞춤 전략을 제안해드립니다.</p>
-                <a href="#contact" class="btn btn-primary btn-large">
-                    무료 상담 신청하기
-                    <span class="btn-arrow">→</span>
-                </a>
+                <h2 class="cta-title">
+                    지금이 가장 좋은 조건입니다
+                </h2>
+                <p class="cta-desc">
+                    렌트프리 3개월 + 관리비 0원 프로모션은 <strong>2월 말 마감</strong>.<br>
+                    이미 이번 달 <strong>47팀</strong>이 투어를 신청했습니다.
+                </p>
+                <!-- CTA #4 -->
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary btn-large btn-glow">
+                        30초 만에 투어 신청 →
+                    </a>
+                    <a href="tel:18335500" class="btn btn-outline btn-large">
+                        📞 전화 상담 1833-5500
+                    </a>
+                </div>
+                <div class="cta-guarantee">
+                    🔒 강매 없는 무료 투어 · 24시간 내 연락 · 개인정보 보호
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- ======================================
+         S10: CONTACT FORM — 간소화 + 신뢰 장치
+         CRO: 필드 최소화 (인지 부하 감소)
+         CRO: 신뢰 장치 (보증 문구, 응답 시간)
+         ====================================== -->
     <section class="contact" id="contact">
         <div class="container">
             <div class="contact-wrapper">
                 <div class="contact-info fade-in">
-                    <span class="section-tag">CONTACT</span>
-                    <h2 class="section-title">문의하기</h2>
-                    <p class="contact-desc">마케팅에 대한 궁금한 점이 있으시다면 언제든 연락주세요. 24시간 이내에 답변드립니다.</p>
+                    <h2 class="section-title">무료 투어<br>신청하기</h2>
+                    <p class="contact-desc">
+                        30초면 끝. 신청 후 <strong>24시간 내</strong> 전담 상담사가 연락드립니다.<br>
+                        부담 없이 방문하시고, 직접 확인해 보세요.
+                    </p>
                     <div class="contact-details">
                         <div class="contact-item">
                             <div class="contact-item-icon">📞</div>
-                            <div>
-                                <strong>전화 문의</strong>
-                                <p>02-1234-5678</p>
+                            <div><strong>전화 상담</strong>
+                                <p>1833-5500 (평일 09:00~18:00)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">💬</div>
+                            <div><strong>카카오톡 상담</strong>
+                                <p>@스페이스원 (실시간 응답)</p>
                             </div>
                         </div>
                         <div class="contact-item">
                             <div class="contact-item-icon">✉️</div>
-                            <div>
-                                <strong>이메일</strong>
-                                <p>contact@realmarketing.kr</p>
+                            <div><strong>이메일</strong>
+                                <p>contact@spaceone.kr</p>
                             </div>
                         </div>
-                        <div class="contact-item">
-                            <div class="contact-item-icon">📍</div>
-                            <div>
-                                <strong>오피스</strong>
-                                <p>서울특별시 강남구 테헤란로 123</p>
-                            </div>
-                        </div>
-                        <div class="contact-item">
-                            <div class="contact-item-icon">⏰</div>
-                            <div>
-                                <strong>운영 시간</strong>
-                                <p>평일 09:00 - 18:00</p>
-                            </div>
-                        </div>
+                    </div>
+                    <!-- 신뢰 장치 -->
+                    <div class="contact-trust">
+                        <div class="trust-badge-item">✅ 강매 절대 없음</div>
+                        <div class="trust-badge-item">✅ 24시간 내 연락</div>
+                        <div class="trust-badge-item">✅ 개인정보 암호화 보호</div>
                     </div>
                 </div>
                 <form class="contact-form fade-in" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">이름 / 회사명</label>
-                        <input type="text" id="name" name="name" placeholder="홍길동 / 주식회사 OO" required>
+                    <h3 class="form-title">🏢 투어 신청서</h3>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">이름 *</label>
+                            <input type="text" id="name" placeholder="홍길동" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">연락처 *</label>
+                            <input type="tel" id="phone" placeholder="010-0000-0000" required>
+                        </div>
                     </div>
                     <div class="form-row">
                         <div class="form-group">
-                            <label for="phone">연락처</label>
-                            <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required>
+                            <label for="product">관심 상품</label>
+                            <select id="product">
+                                <option value="">선택해주세요</option>
+                                <option value="starter">스타터 (1~4인)</option>
+                                <option value="growth">그로스 (5~10인) ← 인기</option>
+                                <option value="scaleup">스케일업 (11~20인)</option>
+                                <option value="enterprise">엔터프라이즈 (20인+)</option>
+                            </select>
                         </div>
                         <div class="form-group">
-                            <label for="email">이메일</label>
-                            <input type="email" id="email" name="email" placeholder="example@email.com">
+                            <label for="location">희망 지점</label>
+                            <select id="location">
+                                <option value="">선택해주세요</option>
+                                <option value="gangnam">강남점 (잔여 2석)</option>
+                                <option value="yeoksam">역삼점</option>
+                                <option value="euljiro">을지로점 (잔여 3석)</option>
+                                <option value="seongsu">성수점</option>
+                                <option value="etc">기타 지점</option>
+                            </select>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label for="service">관심 서비스</label>
-                        <select id="service" name="service">
-                            <option value="">선택해주세요</option>
-                            <option value="sns">SNS 마케팅</option>
-                            <option value="search">검색광고 (SA)</option>
-                            <option value="content">콘텐츠 마케팅</option>
-                            <option value="branding">브랜딩 전략</option>
-                            <option value="total">통합 마케팅</option>
-                        </select>
+                        <label for="message">추가 문의사항</label>
+                        <textarea id="message" rows="3" placeholder="궁금한 점을 자유롭게 적어주세요 (선택)"></textarea>
                     </div>
-                    <div class="form-group">
-                        <label for="message">문의 내용</label>
-                        <textarea id="message" name="message" rows="4"
-                            placeholder="마케팅 관련 궁금한 점이나 현재 상황을 자유롭게 적어주세요."></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-full">
-                        상담 신청하기
-                        <span class="btn-arrow">→</span>
+                    <button type="submit" class="btn btn-primary btn-full btn-large">
+                        무료 투어 신청하기 →
                     </button>
+                    <p class="form-privacy">
+                        신청 시 <a href="#">개인정보처리방침</a>에 동의합니다.
+                    </p>
                 </form>
             </div>
         </div>
@@ -409,42 +826,48 @@
             <div class="footer-top">
                 <div class="footer-brand">
                     <a href="#" class="nav-logo">
-                        <span class="logo-icon">◆</span>
-                        <span class="logo-text">실전마케팅</span>
+                        <span class="logo-icon">S</span>
+                        <span>SPACE<span class="logo-accent">ONE</span></span>
                     </a>
-                    <p class="footer-tagline">매출을 바꾸는 진짜 마케팅</p>
+                    <p class="footer-tagline">당신의 비즈니스를 위한 최적의 공간</p>
                 </div>
                 <div class="footer-links">
                     <div class="footer-col">
                         <h4>서비스</h4>
-                        <a href="#services">SNS 마케팅</a>
-                        <a href="#services">검색광고</a>
-                        <a href="#services">콘텐츠 마케팅</a>
-                        <a href="#services">브랜딩 전략</a>
+                        <a href="#products">상품 안내</a>
+                        <a href="#locations">지점 위치</a>
+                        <a href="#reviews">입주 후기</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>고객지원</h4>
+                        <a href="#faq">자주 묻는 질문</a>
+                        <a href="#contact">투어 신청</a>
+                        <a href="tel:18335500">1833-5500</a>
                     </div>
                     <div class="footer-col">
                         <h4>회사</h4>
-                        <a href="#results">실적 소개</a>
-                        <a href="#testimonials">고객 후기</a>
-                        <a href="#contact">문의하기</a>
-                    </div>
-                    <div class="footer-col">
-                        <h4>소셜</h4>
-                        <a href="#">Instagram</a>
-                        <a href="#">YouTube</a>
-                        <a href="#">Blog</a>
+                        <a href="#">회사 소개</a>
+                        <a href="#">채용</a>
+                        <a href="#">블로그</a>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>© 2025 실전 사업자 마케팅. All rights reserved.</p>
+                <p>© 2025 SpaceOne Inc. All rights reserved.</p>
                 <div class="footer-legal">
-                    <a href="#">개인정보처리방침</a>
                     <a href="#">이용약관</a>
+                    <a href="#">개인정보처리방침</a>
                 </div>
             </div>
         </div>
     </footer>
+
+    <!-- CRO: 모바일 스티키 CTA (하단 고정) -->
+    <div class="sticky-cta" id="stickyCta">
+        <a href="#contact" class="btn btn-primary btn-full">
+            🔥 무료 투어 신청 · 렌트프리 3개월
+        </a>
+    </div>
 
     <script src="script.js"></script>
 </body>
